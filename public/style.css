@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=JetBrains+Mono:wght@300;400&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "JetBrains Mono", monospace;
+}
+
+body {
+  color: white;
+  background-color: #1a2023;
+  height: 100vh;
+  text-align: center;
+}
+
+h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 50px;
+}
+
+.center-container {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.pxyinput {
+  width: min(600px, 90vw);
+  height: 50px;
+  margin: 10px;
+  padding: 5px 15px;
+  background-color: #111;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  color: white;
+  text-align: center;
+}
+
+.pxyinput:focus {
+  outline: 2px solid #0284d4;
+}
+
+.frame {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  border: none;
+  background-color: white;
+}

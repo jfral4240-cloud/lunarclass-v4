@@ -2,7 +2,6 @@ import { createBareServer } from '@tomphttp/bare-server-node';
 import express from "express";
 import { createServer } from "node:http";
 import { uvPath } from "@titaniumnetwork-dev/ultraviolet";
-import { join } from "node:path";
 import { hostname } from "node:os";
 import { fileURLToPath } from "url";
 
@@ -14,10 +13,9 @@ const app = express();
 app.use(express.static(publicPath));
 app.use("/uv/", express.static(uvPath));
 
-// Error for everything else
+// Everything else goes back to the proxy page
 app.use((req, res) => {
-  res.status(404); 
-  res.sendFile(join(publicPath, "404.html"));
+  res.redirect("/");
 });
 
 const server = createServer();
